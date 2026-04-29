@@ -1,0 +1,31 @@
+# Обработка изображений и удаление фона (Этап 0)
+rembg>=2.0.50,<3.0
+Pillow>=10.0.0
+onnxruntime>=1.16.0
+
+# Telegram Bot
+aiogram>=3.0.0
+
+# AI: Google Gemini (новый SDK, старый google-generativeai deprecated)
+google-genai>=1.0.0
+
+# Virtual Try-On (Fal.ai — Fashn tryon v1.6)
+fal-client>=0.4.0
+
+# Backend — Этап 1: БД и конфиг (Async)
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+sqlalchemy[asyncio]>=2.0.0
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# Тесты
+pytest>=7.0.0
+
+# Позже: API и очереди
+# fastapi>=0.109.0
+# uvicorn[standard]>=0.27.0
+# celery[redis]>=5.3.0
+# redis>=5.0.0
+# python-multipart>=0.0.6

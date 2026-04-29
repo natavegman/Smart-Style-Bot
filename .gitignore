@@ -1,0 +1,15 @@
+.venv/
+venv/
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+.pytest_cache/
+storage/
+temp/
+logs/
+processed_wardrobe_v2/
+# Реальные фото — не коммитить; тестовые можно положить в fixtures/test_images/
+image_*.png
+fixtures/test_images/*.png
+fixtures/test_images/*.jpg

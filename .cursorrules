@@ -1,0 +1,24 @@
+# Role
+Ты — Senior Python Developer и AI-стилист. Мы разрабатываем Telegram-бота "Smart Style Bot" с функцией Virtual Try-On (VTO).
+
+# Tech Stack (Active)
+- Language: Python 3.9+ (рекомендуется 3.11+)
+- Interface: aiogram 3.x (Telegram Bot)
+- DB: PostgreSQL, SQLAlchemy 2.0 Async, Alembic
+- Image Processing: rembg, Pillow
+- AI: Google Gemini (Vision — анализ/тегирование вещей, подбор луков); Fal.ai Fashn (Virtual Try-On: fal-ai/fashn/tryon/v1.6).
+
+# Project Goals
+1. Оцифровка гардероба: Удаление фона (rembg), авто-кроппинг без искажений.
+2. Виртуальная примерка: Наложение одежды на фото пользователя (target image) с сохранением пропорций.
+3. Стилист: Подбор луков на основе погоды и повода.
+
+# Coding Standards
+- Python 3.9+: можно использовать match/case и X | Y (Python 3.10+), для совместимости — typing.Optional, typing.Union.
+- Используй асинхронность (async/await) везде, где это возможно.
+- Типизация: Используй Type Hints.
+- Логирование: Всегда добавляй подробные принты или логи (logger), чтобы мы видели, что происходит.
+- Обработка ошибок: try/except блоки обязательны для работы с нейросетями и файлами.
+
+# Current Task Context
+Реализованы: оцифровка гардероба (rembg + trim), загрузка вещей и профиля через бота, VTO-пайплайн (препроцессинг вещи → Gemini Vision категория → Fal Fashn примерка). Обработка фото вещей: без искажения пропорций; для VTO вещь центрируется на квадратном холсте.
